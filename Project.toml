@@ -16,7 +16,7 @@ FriBidi_jll = "559328eb-81f9-559d-9380-de523a88c83c"
 [compat]
 Fontconfig_jll = "2.17.1"
 Libdl = "< 0.0.1, 1"
-julia = "1.6"
+julia = "1.10"
 JLLWrappers = "1.7.0"
 FreeType2_jll = "2.13.4"
 HarfBuzz_jll = "100.14003"
